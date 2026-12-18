@@ -75,17 +75,17 @@ These are questions I would investigate.
 
 I configured the `nvidia-nemotron-3.5-lightning-30b-a3b-pi` using the NVIDIA API Catalog. My live diagnostic checks passed provider connectivity and inference. The read-only agent started with 14 available skills, eight workflows, and quality pack `docsfab-default@1.0.0`.
 
-![DocsFab read-only live-agent startup](images/DocsFab.png)
+![DocsFab read-only live-agent startup](images/docsFab.png)
 
 I asked the agent to review only the installation instructions for the first-time Ubuntu WSL2 user, checking prerequisites, command validity, verification steps, and consistency with the available repository content. I requested source locations and a clear line between confirmed issues, suggestions, and insufficient evidence, without editing files. 
 
 
-![Installation documentation request](images/DocsFab2.png)
+![Installation documentation request](images/docsFab2.png)
 
 The agent tried to read repository evidence before loading the required documentation skill. DocsFab blocked at least eight attempts and provided guidance on resolving the error. I interrupted the session after observing repeated unsuccessful attempts. No complete review was performed. 
 
 
-![Blocked error messages](images/DocsFab3.png)
+![Blocked error messages](images/docsFab3.png)
 
 Given that I tested only one model configuration on one task, I cannot determine the cause. While DocsFab successfully prevented the agent from proceeding, the agent was unable to recover in this session. Every unsuccessful attempt potentially adds time and consumes tokens without producing a useful result.
 
